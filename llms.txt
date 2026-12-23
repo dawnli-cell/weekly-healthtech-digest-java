@@ -1,0 +1,19 @@
+# weekly-healthtech-digest-java
+
+> Schedule a patient-safe weekly appointment digest with a Spring-style Java service.
+
+## What this repository proves
+
+User outcome: A focused Java service that filters and redacts appointment data before scheduling a weekly operational digest.
+Use case: healthtech-weekly-digest
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient.createCron`
+
+Infrai capabilities used: cron.create
+Runnable entry points: see README.md
+Verification sources: `src/test/java/healthdigest/AppointmentDigestTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
